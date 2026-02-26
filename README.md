@@ -10,38 +10,65 @@ MCP server for ChatGPT Codex API via OAuth authentication. Uses your ChatGPT Plu
 
 ## Installation
 
-### 1. Clone and Build
+### Prerequisites
+
+- Node.js 18+
+- ChatGPT Plus or Pro subscription
+- Claude Code CLI
+
+### 1. Clone Repository
 
 ```bash
-cd ~/Projects/mcp/chatgpt-codex-mcp
+git clone https://github.com/insightflo/chatgpt-codex-mcp.git
+cd chatgpt-codex-mcp
+```
+
+### 2. Install Dependencies
+
+```bash
 npm install
+```
+
+### 3. Build
+
+```bash
 npm run build
 ```
 
-### 2. Configure Claude Code
+### 4. Configure Claude Code
 
-Add to `~/.claude/settings.json` or `.mcp.json`:
+Add to `~/.claude/settings.json` or your project's `.mcp.json`:
 
 ```json
 {
   "mcpServers": {
     "chatgpt-codex": {
       "command": "node",
-      "args": ["/Users/YOUR_USERNAME/Projects/mcp/chatgpt-codex-mcp/dist/index.js"]
+      "args": ["/ABSOLUTE/PATH/TO/chatgpt-codex-mcp/dist/index.js"]
     }
   }
 }
 ```
 
-### 3. Authenticate
+> **Important**: Use absolute path. Replace `/ABSOLUTE/PATH/TO/` with your actual path.
+>
+> Example: `/Users/username/Projects/mcp/chatgpt-codex-mcp/dist/index.js`
 
-Before using, you need to authenticate:
+### 5. Authenticate
+
+Before using, authenticate with your ChatGPT account:
 
 ```bash
-node dist/index.js login
+node login.mjs
 ```
 
-Or use the `chatgpt_login` tool from Claude.
+Or use the `chatgpt_login` tool from Claude:
+
+```
+Claude: [Uses chatgpt_login tool]
+```
+
+A browser window will open for OAuth login. Complete the login and return to Claude.
 
 ## Available Tools
 
