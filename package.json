@@ -1,0 +1,35 @@
+{
+  "name": "chatgpt-codex-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for ChatGPT Codex API via OAuth (ChatGPT Plus/Pro subscription)",
+  "main": "dist/index.js",
+  "type": "module",
+  "bin": {
+    "chatgpt-codex-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "npx tsx src/index.ts"
+  },
+  "keywords": [
+    "mcp",
+    "chatgpt",
+    "codex",
+    "oauth",
+    "gpt-5"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.5.0",
+    "@openauthjs/openauth": "^0.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.4",
+    "typescript": "^5.4.2"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
